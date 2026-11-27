@@ -18,8 +18,8 @@ public class InterestSchedule {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long interestScheduleId;
 
-    @ManyToMany
-    @JoinColumn(name = "loan_id")
+    @ManyToOne(fetch = FetchType.LAZY, optional = false)
+    @JoinColumn(name = "loan_id", nullable = false)
     private Loan loan;
 
     private LocalDate periodStart;  // 이자 계산 시작일
