@@ -1,0 +1,42 @@
+# VCS, IDE and local tool settings
+**/.git
+.idea/
+.vscode/
+.claude/
+*.iml
+
+# Secrets: environment files, keys, certificates, keystores, credentials
+**/.env
+**/.env.*
+!**/.env.example
+**/*.key
+**/*.pem
+**/*.p12
+**/*.pfx
+**/*.crt
+**/*.jks
+**/*.keystore
+**/secrets/
+**/credentials*.json
+**/service-account*.json
+**/application-local.*
+**/application-secret*
+
+# Databases, dumps, data and uploads
+**/*.db
+**/*.mv.db
+**/*.trace.db
+**/*.sqlite
+**/*.dump
+**/*.sql.gz
+/data/
+**/uploads/
+
+# Build outputs and logs
+.gradle/
+build/
+out/
+bin/
+**/node_modules/
+**/*.log
+HELP.md
